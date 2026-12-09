@@ -1,0 +1,39 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #d5c2e8;
+  color: black;
+  margin: 20px;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color:#4b306a;
+}
+
+h2{
+  border-bottom: 2px solid #68468a;
+  padding-bottom: 5px;
+}
+
+p{
+  border: 2px solid black;
+  background-color: #e6d9f2;
+  padding: 10px;
+  border-radius: 5px;
+  line-height: 1.5;
+}
+
+img{
+  border: 3px solid black;
+}
+
+.my-work {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.work-card {
+  padding: 15px;
+  flex: 1 1 300px;
+}
